@@ -8,7 +8,7 @@ Ingeniero de Sistemas | Máster en Big Data & Business Analytics (2025)
 ### 🚀 Proyectos destacados
 | Proyecto | Tecnologías | Descripción |
 |---------|-------------|-------------|
-| 🏨 [Sistema de Reservas Turísticas](link) | SQL Server • Power BI • DAX | Análisis completo de ocupación hotelera y predicción de cancelaciones |
+| 🏨 [Sistema de Reservas Turísticas](https://github.com/yeisonV26/An-lisis-Predictivo-de-Cancelaciones-en-Reservas-Hoteleras.) | SQL Server • Power BI • DAX | Análisis completo de ocupación hotelera y predicción de cancelaciones |
 
 📧 yeiasvs@gmail.com | [LinkedIn](https://linkedin.com/in/yeison-asdrubal-vela-santini-395155208) | Colombia (disponible híbrido/remoto)
 
